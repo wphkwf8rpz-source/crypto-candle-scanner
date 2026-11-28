@@ -56,5 +56,8 @@
   "Spot:JSTUSDT:4h:2026-11-28 03:59 UTC": true,
   "Spot:TLMUSDT:6h:2026-11-28 11:59 UTC": true,
   "Spot:LISTAUSDT:3m:2026-11-28 12:56 UTC": true,
-  "Spot:MITOUSDT:30m:2026-11-28 12:29 UTC": true
+  "Spot:MITOUSDT:30m:2026-11-28 12:29 UTC": true,
+  "Spot:UNIUSDT:3m:2026-11-28 14:02 UTC": true,
+  "Spot:AAVEUSDT:3m:2026-11-28 14:02 UTC": true,
+  "Spot:MSTRBUSDT:3m:2026-11-28 14:02 UTC": true
 }
