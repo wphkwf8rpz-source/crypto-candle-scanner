@@ -73,5 +73,10 @@
   "Spot:OPGUSDT:12h:2026-11-28 23:59 UTC": true,
   "Spot:PEOPLEUSDT:2h:2026-11-29 07:59 UTC": true,
   "Spot:牛来USDT:15m:2026-11-29 09:44 UTC": true,
-  "Spot:SPCXBUSDT:12h:2026-11-28 23:59 UTC": true
+  "Spot:SPCXBUSDT:12h:2026-11-28 23:59 UTC": true,
+  "Spot:MMTUSDT:1h:2026-11-29 17:59 UTC": true,
+  "Spot:SKHYBUSDT:5m:2026-11-29 18:39 UTC": true,
+  "Spot:JSTUSDT:3m:2026-11-29 18:38 UTC": true,
+  "Spot:SPCXBUSDT:5m:2026-11-29 18:39 UTC": true,
+  "Spot:KAVAUSDT:12h:2026-11-29 11:59 UTC": true
 }
