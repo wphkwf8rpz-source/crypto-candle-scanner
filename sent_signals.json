@@ -64,5 +64,11 @@
   "Spot:PARTIUSDT:1h:2026-11-28 19:59 UTC": true,
   "Spot:BCHUSDT:30m:2026-11-28 20:29 UTC": true,
   "Spot:WCTUSDT:5m:2026-11-28 20:49 UTC": true,
-  "Spot:WCTUSDT:15m:2026-11-28 20:44 UTC": true
+  "Spot:WCTUSDT:15m:2026-11-28 20:44 UTC": true,
+  "Spot:SENTUSDT:6h:2026-11-28 23:59 UTC": true,
+  "Spot:CFGUSDT:8h:2026-11-28 23:59 UTC": true,
+  "Spot:KAVAUSDT:6h:2026-11-28 23:59 UTC": true,
+  "Spot:BCHUSDT:5m:2026-11-29 01:49 UTC": true,
+  "Spot:NVDABUSDT:5m:2026-11-29 01:49 UTC": true,
+  "Spot:OPGUSDT:12h:2026-11-28 23:59 UTC": true
 }
