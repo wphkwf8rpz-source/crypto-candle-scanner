@@ -98,5 +98,9 @@
   "Spot:YBUSDT:3d:2026-11-29 23:59 UTC": true,
   "Spot:EWYBUSDT:1h:2026-11-30 08:59 UTC": true,
   "Spot:币安人生USDT:2h:2026-11-30 07:59 UTC": true,
-  "Spot:SOXSBUSDT:30m:2026-11-30 22:29 UTC": true
+  "Spot:SOXSBUSDT:30m:2026-11-30 22:29 UTC": true,
+  "Spot:SKHYBUSDT:6h:2026-12-01 05:59 UTC": true,
+  "Spot:VANAUSDT:8h:2026-12-01 07:59 UTC": true,
+  "Spot:SYRUPUSDT:8h:2026-12-01 07:59 UTC": true,
+  "Spot:ACEUSDT:1h:2026-12-01 10:59 UTC": true
 }
