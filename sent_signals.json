@@ -102,5 +102,8 @@
   "Spot:SKHYBUSDT:6h:2026-12-01 05:59 UTC": true,
   "Spot:VANAUSDT:8h:2026-12-01 07:59 UTC": true,
   "Spot:SYRUPUSDT:8h:2026-12-01 07:59 UTC": true,
-  "Spot:ACEUSDT:1h:2026-12-01 10:59 UTC": true
+  "Spot:ACEUSDT:1h:2026-12-01 10:59 UTC": true,
+  "Spot:USD1USDT:12h:2026-12-01 23:59 UTC": true,
+  "Spot:ANTBUSDT:12h:2026-12-01 23:59 UTC": true,
+  "Spot:NILUSDT:3m:2026-12-02 09:23 UTC": true
 }
