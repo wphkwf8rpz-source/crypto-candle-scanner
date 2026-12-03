@@ -105,5 +105,11 @@
   "Spot:ACEUSDT:1h:2026-12-01 10:59 UTC": true,
   "Spot:USD1USDT:12h:2026-12-01 23:59 UTC": true,
   "Spot:ANTBUSDT:12h:2026-12-01 23:59 UTC": true,
-  "Spot:NILUSDT:3m:2026-12-02 09:23 UTC": true
+  "Spot:NILUSDT:3m:2026-12-02 09:23 UTC": true,
+  "Spot:STRKUSDT:1h:2026-12-03 10:59 UTC": true,
+  "Spot:XAUTUSDT:6h:2026-12-03 05:59 UTC": true,
+  "Spot:PAXGUSDT:6h:2026-12-03 05:59 UTC": true,
+  "Spot:ALGOUSDT:1h:2026-12-03 10:59 UTC": true,
+  "Spot:KORUBUSDT:12h:2026-12-02 23:59 UTC": true,
+  "Spot:CKBUSDT:1h:2026-12-03 10:59 UTC": true
 }
