@@ -121,5 +121,6 @@
   "Spot:NBISBUSDT:1d:2026-12-03 23:59 UTC": true,
   "Spot:OPUSDT:1d:2026-12-03 23:59 UTC": true,
   "Spot:INTCBUSDT:1d:2026-12-03 23:59 UTC": true,
-  "Spot:TQQQBUSDT:1d:2026-12-03 23:59 UTC": true
+  "Spot:TQQQBUSDT:1d:2026-12-03 23:59 UTC": true,
+  "Spot:INJUSDT:6h:2026-12-04 11:59 UTC": true
 }
