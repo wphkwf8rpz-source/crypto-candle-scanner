@@ -136,5 +136,8 @@
   "Spot:QNTUSDT:5m:2026-12-05 04:39 UTC": true,
   "Spot:QNTUSDT:30m:2026-12-05 04:29 UTC": true,
   "Spot:APTUSDT:30m:2026-12-05 04:29 UTC": true,
-  "Spot:EULUSDT:15m:2026-12-05 13:44 UTC": true
+  "Spot:EULUSDT:15m:2026-12-05 13:44 UTC": true,
+  "Spot:DOGEUSDT:30m:2026-12-05 21:29 UTC": true,
+  "Spot:STRKUSDT:1m:2026-12-05 21:43 UTC": true,
+  "Spot:STRKUSDT:5m:2026-12-05 21:39 UTC": true
 }
