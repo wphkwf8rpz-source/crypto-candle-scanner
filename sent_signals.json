@@ -122,5 +122,18 @@
   "Spot:OPUSDT:1d:2026-12-03 23:59 UTC": true,
   "Spot:INTCBUSDT:1d:2026-12-03 23:59 UTC": true,
   "Spot:TQQQBUSDT:1d:2026-12-03 23:59 UTC": true,
-  "Spot:INJUSDT:6h:2026-12-04 11:59 UTC": true
+  "Spot:INJUSDT:6h:2026-12-04 11:59 UTC": true,
+  "Spot:SOLUSDT:30m:2026-12-05 04:29 UTC": true,
+  "Spot:XRPUSDT:30m:2026-12-05 04:29 UTC": true,
+  "Spot:DOGEUSDT:30m:2026-12-05 04:29 UTC": true,
+  "Spot:UNIUSDT:30m:2026-12-05 04:29 UTC": true,
+  "Spot:SUIUSDT:30m:2026-12-05 04:29 UTC": true,
+  "Spot:WBTCUSDT:30m:2026-12-05 04:29 UTC": true,
+  "Spot:ADAUSDT:30m:2026-12-05 04:29 UTC": true,
+  "Spot:TAOUSDT:30m:2026-12-05 04:29 UTC": true,
+  "Spot:ZROUSDT:5m:2026-12-05 04:39 UTC": true,
+  "Spot:ONDOUSDT:30m:2026-12-05 04:29 UTC": true,
+  "Spot:QNTUSDT:5m:2026-12-05 04:39 UTC": true,
+  "Spot:QNTUSDT:30m:2026-12-05 04:29 UTC": true,
+  "Spot:APTUSDT:30m:2026-12-05 04:29 UTC": true
 }
