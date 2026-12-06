@@ -145,5 +145,8 @@
   "Spot:DOTUSDT:15m:2026-12-06 02:44 UTC": true,
   "Spot:WBETHUSDT:15m:2026-12-06 02:44 UTC": true,
   "Spot:牛来USDT:15m:2026-12-06 02:44 UTC": true,
-  "Spot:ANTBUSDT:4h:2026-12-05 23:59 UTC": true
+  "Spot:ANTBUSDT:4h:2026-12-05 23:59 UTC": true,
+  "Spot:UNIUSDT:6h:2026-12-06 05:59 UTC": true,
+  "Spot:FETUSDT:1h:2026-12-06 10:59 UTC": true,
+  "Spot:MARSCOINUSDT:1h:2026-12-06 10:59 UTC": true
 }
