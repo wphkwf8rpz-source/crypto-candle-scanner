@@ -139,5 +139,11 @@
   "Spot:EULUSDT:15m:2026-12-05 13:44 UTC": true,
   "Spot:DOGEUSDT:30m:2026-12-05 21:29 UTC": true,
   "Spot:STRKUSDT:1m:2026-12-05 21:43 UTC": true,
-  "Spot:STRKUSDT:5m:2026-12-05 21:39 UTC": true
+  "Spot:STRKUSDT:5m:2026-12-05 21:39 UTC": true,
+  "Spot:BTCUSDT:3m:2026-12-06 02:47 UTC": true,
+  "Spot:WBTCUSDT:3m:2026-12-06 02:47 UTC": true,
+  "Spot:DOTUSDT:15m:2026-12-06 02:44 UTC": true,
+  "Spot:WBETHUSDT:15m:2026-12-06 02:44 UTC": true,
+  "Spot:牛来USDT:15m:2026-12-06 02:44 UTC": true,
+  "Spot:ANTBUSDT:4h:2026-12-05 23:59 UTC": true
 }
