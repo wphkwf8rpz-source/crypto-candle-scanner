@@ -179,5 +179,12 @@
   "Spot:PROMUSDT:8h:2026-12-07 07:59 UTC": true,
   "Spot:DASHUSDT:6h:2026-12-07 05:59 UTC": true,
   "Spot:DASHUSDT:8h:2026-12-07 07:59 UTC": true,
-  "Spot:WOOUSDT:6h:2026-12-07 05:59 UTC": true
+  "Spot:WOOUSDT:6h:2026-12-07 05:59 UTC": true,
+  "Spot:TRXUSDT:6h:2026-12-07 23:59 UTC": true,
+  "Spot:PAXGUSDT:1h:2026-12-07 23:59 UTC": true,
+  "Spot:币安人生USDT:6h:2026-12-07 23:59 UTC": true,
+  "Spot:ERAUSDT:12h:2026-12-07 23:59 UTC": true,
+  "Spot:GUSDT:8h:2026-12-07 23:59 UTC": true,
+  "Spot:BBUSDT:2h:2026-12-07 23:59 UTC": true,
+  "Spot:DOTUSDT:12h:2026-12-07 23:59 UTC": true
 }
