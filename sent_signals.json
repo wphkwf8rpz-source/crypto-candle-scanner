@@ -190,5 +190,18 @@
   "Spot:SPCXBUSDT:2h:2026-12-08 09:59 UTC": true,
   "Spot:LTCUSDT:2h:2026-12-08 09:59 UTC": true,
   "Spot:ESPUSDT:8h:2026-12-08 07:59 UTC": true,
-  "Spot:BCHUSDT:8h:2026-12-08 07:59 UTC": true
+  "Spot:BCHUSDT:8h:2026-12-08 07:59 UTC": true,
+  "Spot:BTCUSDT:12h:2026-12-08 11:59 UTC": true,
+  "Spot:ETHUSDT:12h:2026-12-08 11:59 UTC": true,
+  "Spot:XRPUSDT:12h:2026-12-08 11:59 UTC": true,
+  "Spot:EDENUSDT:2h:2026-12-08 21:59 UTC": true,
+  "Spot:PEPEUSDT:12h:2026-12-08 11:59 UTC": true,
+  "Spot:TRXUSDT:12h:2026-12-08 11:59 UTC": true,
+  "Spot:ADAUSDT:12h:2026-12-08 11:59 UTC": true,
+  "Spot:MSTRBUSDT:12h:2026-12-08 11:59 UTC": true,
+  "Spot:NMRUSDT:12h:2026-12-08 11:59 UTC": true,
+  "Spot:JSTUSDT:3m:2026-12-08 22:11 UTC": true,
+  "Spot:WBTCUSDT:1h:2026-12-08 21:59 UTC": true,
+  "Spot:WBTCUSDT:12h:2026-12-08 11:59 UTC": true,
+  "Spot:RENDERUSDT:12h:2026-12-08 11:59 UTC": true
 }
