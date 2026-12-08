@@ -186,5 +186,9 @@
   "Spot:ERAUSDT:12h:2026-12-07 23:59 UTC": true,
   "Spot:GUSDT:8h:2026-12-07 23:59 UTC": true,
   "Spot:BBUSDT:2h:2026-12-07 23:59 UTC": true,
-  "Spot:DOTUSDT:12h:2026-12-07 23:59 UTC": true
+  "Spot:DOTUSDT:12h:2026-12-07 23:59 UTC": true,
+  "Spot:SPCXBUSDT:2h:2026-12-08 09:59 UTC": true,
+  "Spot:LTCUSDT:2h:2026-12-08 09:59 UTC": true,
+  "Spot:ESPUSDT:8h:2026-12-08 07:59 UTC": true,
+  "Spot:BCHUSDT:8h:2026-12-08 07:59 UTC": true
 }
