@@ -232,5 +232,6 @@
   "Spot:PUMPUSDT:3m:2026-12-11 03:38 UTC": true,
   "Spot:HBARUSDT:3m:2026-12-11 03:38 UTC": true,
   "Spot:SAPIENUSDT:1d:2026-12-10 23:59 UTC": true,
-  "Spot:EWYBUSDT:3m:2026-12-11 03:38 UTC": true
+  "Spot:EWYBUSDT:3m:2026-12-11 03:38 UTC": true,
+  "Spot:LTCUSDT:6h:2026-12-11 17:59 UTC": true
 }
