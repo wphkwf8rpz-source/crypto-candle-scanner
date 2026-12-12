@@ -233,5 +233,10 @@
   "Spot:HBARUSDT:3m:2026-12-11 03:38 UTC": true,
   "Spot:SAPIENUSDT:1d:2026-12-10 23:59 UTC": true,
   "Spot:EWYBUSDT:3m:2026-12-11 03:38 UTC": true,
-  "Spot:LTCUSDT:6h:2026-12-11 17:59 UTC": true
+  "Spot:LTCUSDT:6h:2026-12-11 17:59 UTC": true,
+  "Spot:BTCUSDT:30m:2026-12-12 10:29 UTC": true,
+  "Spot:XRPUSDT:2h:2026-12-12 09:59 UTC": true,
+  "Spot:ADAUSDT:6h:2026-12-12 05:59 UTC": true,
+  "Spot:ALLOUSDT:1d:2026-12-11 23:59 UTC": true,
+  "Spot:WBTCUSDT:30m:2026-12-12 10:29 UTC": true
 }
