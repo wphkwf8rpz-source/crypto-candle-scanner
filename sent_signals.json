@@ -255,5 +255,9 @@
   "Spot:USD1USDT:4h:2026-12-14 23:59 UTC": true,
   "Spot:INITUSDT:3d:2026-12-14 23:59 UTC": true,
   "Spot:SAPIENUSDT:8h:2026-12-14 23:59 UTC": true,
-  "Spot:CFXUSDT:30m:2026-12-15 02:29 UTC": true
+  "Spot:CFXUSDT:30m:2026-12-15 02:29 UTC": true,
+  "Spot:TRUMPUSDT:1h:2026-12-15 21:59 UTC": true,
+  "Spot:INJUSDT:4h:2026-12-15 19:59 UTC": true,
+  "Spot:FRAXUSDT:30m:2026-12-15 22:29 UTC": true,
+  "Spot:OPGUSDT:8h:2026-12-15 15:59 UTC": true
 }
