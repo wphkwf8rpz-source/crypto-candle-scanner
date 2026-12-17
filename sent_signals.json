@@ -296,5 +296,12 @@
   "Spot:AAVEUSDT:4h:2026-12-17 15:59 UTC": true,
   "Spot:XPLUSDT:4h:2026-12-17 15:59 UTC": true,
   "Spot:SKHYBUSDT:8h:2026-12-17 15:59 UTC": true,
-  "Spot:NMRUSDT:4h:2026-12-17 15:59 UTC": true
+  "Spot:NMRUSDT:4h:2026-12-17 15:59 UTC": true,
+  "Spot:ETHUSDT:2h:2026-12-17 21:59 UTC": true,
+  "Spot:LINKUSDT:2h:2026-12-17 21:59 UTC": true,
+  "Spot:TAOUSDT:4h:2026-12-17 19:59 UTC": true,
+  "Spot:HBARUSDT:2h:2026-12-17 21:59 UTC": true,
+  "Spot:WBETHUSDT:2h:2026-12-17 21:59 UTC": true,
+  "Spot:DOTUSDT:2h:2026-12-17 21:59 UTC": true,
+  "Spot:APTUSDT:2h:2026-12-17 21:59 UTC": true
 }
