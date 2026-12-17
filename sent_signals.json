@@ -282,5 +282,13 @@
   "Spot:QQQBUSDT:3m:2026-12-17 07:29 UTC": true,
   "Spot:QQQBUSDT:30m:2026-12-17 07:29 UTC": true,
   "Spot:FLOKIUSDT:4h:2026-12-17 03:59 UTC": true,
-  "Spot:FILUSDT:1h:2026-12-17 06:59 UTC": true
+  "Spot:FILUSDT:1h:2026-12-17 06:59 UTC": true,
+  "Spot:HYPEUSDT:4h:2026-12-17 11:59 UTC": true,
+  "Spot:TRUMPUSDT:12h:2026-12-17 11:59 UTC": true,
+  "Spot:FRAXUSDT:12h:2026-12-17 11:59 UTC": true,
+  "Spot:MONUSDT:1m:2026-12-17 14:34 UTC": true,
+  "Spot:ZROUSDT:4h:2026-12-17 11:59 UTC": true,
+  "Spot:SKHYBUSDT:6h:2026-12-17 11:59 UTC": true,
+  "Spot:MMTUSDT:2d:2026-12-16 23:59 UTC": true,
+  "Spot:SAPIENUSDT:1d:2026-12-16 23:59 UTC": true
 }
