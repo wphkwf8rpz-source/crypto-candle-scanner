@@ -322,5 +322,11 @@
   "Spot:AEROUSDT:4h:2026-12-18 11:59 UTC": true,
   "Spot:SKYUSDT:6h:2026-12-18 11:59 UTC": true,
   "Spot:WBETHUSDT:1m:2026-12-18 15:02 UTC": true,
-  "Spot:FFUSDT:12h:2026-12-18 11:59 UTC": true
+  "Spot:FFUSDT:12h:2026-12-18 11:59 UTC": true,
+  "Spot:ETHUSDT:1h:2026-12-18 18:59 UTC": true,
+  "Spot:LINKUSDT:1h:2026-12-18 18:59 UTC": true,
+  "Spot:AVAXUSDT:3m:2026-12-18 19:41 UTC": true,
+  "Spot:FETUSDT:1h:2026-12-18 18:59 UTC": true,
+  "Spot:ZILUSDT:4h:2026-12-18 15:59 UTC": true,
+  "Spot:WBETHUSDT:1h:2026-12-18 18:59 UTC": true
 }
