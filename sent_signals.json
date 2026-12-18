@@ -328,5 +328,8 @@
   "Spot:AVAXUSDT:3m:2026-12-18 19:41 UTC": true,
   "Spot:FETUSDT:1h:2026-12-18 18:59 UTC": true,
   "Spot:ZILUSDT:4h:2026-12-18 15:59 UTC": true,
-  "Spot:WBETHUSDT:1h:2026-12-18 18:59 UTC": true
+  "Spot:WBETHUSDT:1h:2026-12-18 18:59 UTC": true,
+  "Spot:MONUSDT:2h:2026-12-18 21:59 UTC": true,
+  "Spot:VIRTUALUSDT:30m:2026-12-18 22:59 UTC": true,
+  "Spot:CRWVBUSDT:30m:2026-12-18 22:59 UTC": true
 }
