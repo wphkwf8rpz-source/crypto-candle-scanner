@@ -303,5 +303,18 @@
   "Spot:HBARUSDT:2h:2026-12-17 21:59 UTC": true,
   "Spot:WBETHUSDT:2h:2026-12-17 21:59 UTC": true,
   "Spot:DOTUSDT:2h:2026-12-17 21:59 UTC": true,
-  "Spot:APTUSDT:2h:2026-12-17 21:59 UTC": true
+  "Spot:APTUSDT:2h:2026-12-17 21:59 UTC": true,
+  "Spot:WLDUSDT:6h:2026-12-18 05:59 UTC": true,
+  "Spot:WLDUSDT:8h:2026-12-18 07:59 UTC": true,
+  "Spot:SUIUSDT:6h:2026-12-18 05:59 UTC": true,
+  "Spot:TRUMPUSDT:3m:2026-12-18 08:08 UTC": true,
+  "Spot:FILUSDT:6h:2026-12-18 05:59 UTC": true,
+  "Spot:NBISBUSDT:8h:2026-12-18 07:59 UTC": true,
+  "Spot:ARBUSDT:6h:2026-12-18 05:59 UTC": true,
+  "Spot:ARBUSDT:8h:2026-12-18 07:59 UTC": true,
+  "Spot:MRNABUSDT:8h:2026-12-18 07:59 UTC": true,
+  "Spot:DOTUSDT:6h:2026-12-18 05:59 UTC": true,
+  "Spot:APTUSDT:6h:2026-12-18 05:59 UTC": true,
+  "Spot:TIAUSDT:6h:2026-12-18 05:59 UTC": true,
+  "Spot:TSLABUSDT:8h:2026-12-18 07:59 UTC": true
 }
