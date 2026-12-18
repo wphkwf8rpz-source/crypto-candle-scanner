@@ -316,5 +316,11 @@
   "Spot:DOTUSDT:6h:2026-12-18 05:59 UTC": true,
   "Spot:APTUSDT:6h:2026-12-18 05:59 UTC": true,
   "Spot:TIAUSDT:6h:2026-12-18 05:59 UTC": true,
-  "Spot:TSLABUSDT:8h:2026-12-18 07:59 UTC": true
+  "Spot:TSLABUSDT:8h:2026-12-18 07:59 UTC": true,
+  "Spot:ETHUSDT:1m:2026-12-18 15:02 UTC": true,
+  "Spot:EGLDUSDT:6h:2026-12-18 11:59 UTC": true,
+  "Spot:AEROUSDT:4h:2026-12-18 11:59 UTC": true,
+  "Spot:SKYUSDT:6h:2026-12-18 11:59 UTC": true,
+  "Spot:WBETHUSDT:1m:2026-12-18 15:02 UTC": true,
+  "Spot:FFUSDT:12h:2026-12-18 11:59 UTC": true
 }
