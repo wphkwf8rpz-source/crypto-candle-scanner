@@ -374,5 +374,10 @@
   "Spot:TSLABUSDT:5m:2026-12-19 02:14 UTC": true,
   "Spot:WBETHUSDT:15m:2026-12-19 02:14 UTC": true,
   "Spot:CRWVBUSDT:2h:2026-12-19 01:59 UTC": true,
-  "Spot:ICPUSDT:2h:2026-12-19 01:59 UTC": true
+  "Spot:ICPUSDT:2h:2026-12-19 01:59 UTC": true,
+  "Spot:INITUSDT:1h:2026-12-19 07:59 UTC": true,
+  "Spot:SUIUSDT:1h:2026-12-19 07:59 UTC": true,
+  "Spot:EGLDUSDT:8h:2026-12-19 07:59 UTC": true,
+  "Spot:RENDERUSDT:1h:2026-12-19 07:59 UTC": true,
+  "Spot:DASHUSDT:1h:2026-12-19 07:59 UTC": true
 }
