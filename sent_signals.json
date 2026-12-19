@@ -390,5 +390,7 @@
   "Spot:WLDUSDT:4h:2026-12-19 15:59 UTC": true,
   "Spot:VIRTUALUSDT:6h:2026-12-19 17:59 UTC": true,
   "Spot:SPCXBUSDT:4h:2026-12-19 15:59 UTC": true,
-  "Spot:BARDUSDT:6h:2026-12-19 17:59 UTC": true
+  "Spot:BARDUSDT:6h:2026-12-19 17:59 UTC": true,
+  "Spot:ZECUSDT:1m:2026-12-19 21:41 UTC": true,
+  "Spot:PENDLEUSDT:6h:2026-12-19 17:59 UTC": true
 }
