@@ -399,5 +399,7 @@
   "Spot:LTCUSDT:6h:2026-12-19 23:59 UTC": true,
   "Spot:VIRTUALUSDT:1m:2026-12-20 00:07 UTC": true,
   "Spot:LDOUSDT:2h:2026-12-20 03:59 UTC": true,
-  "Spot:ZILUSDT:12h:2026-12-19 23:59 UTC": true
+  "Spot:ZILUSDT:12h:2026-12-19 23:59 UTC": true,
+  "Spot:BARDUSDT:15m:2026-12-20 10:44 UTC": true,
+  "Spot:MORPHOUSDT:6h:2026-12-20 05:59 UTC": true
 }
