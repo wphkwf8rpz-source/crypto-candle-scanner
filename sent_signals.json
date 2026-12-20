@@ -403,5 +403,6 @@
   "Spot:BARDUSDT:15m:2026-12-20 10:44 UTC": true,
   "Spot:MORPHOUSDT:6h:2026-12-20 05:59 UTC": true,
   "Spot:ONDOUSDT:5m:2026-12-20 15:49 UTC": true,
-  "Spot:QNTUSDT:5m:2026-12-20 15:49 UTC": true
+  "Spot:QNTUSDT:5m:2026-12-20 15:49 UTC": true,
+  "Spot:BCHUSDT:2h:2026-12-20 17:59 UTC": true
 }
