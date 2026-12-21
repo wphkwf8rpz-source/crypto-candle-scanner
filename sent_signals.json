@@ -408,5 +408,7 @@
   "Spot:INITUSDT:2h:2026-12-20 21:59 UTC": true,
   "Spot:ALGOUSDT:15m:2026-12-21 01:44 UTC": true,
   "Spot:EGLDUSDT:1d:2026-12-20 23:59 UTC": true,
-  "Spot:CKBUSDT:1d:2026-12-20 23:59 UTC": true
+  "Spot:CKBUSDT:1d:2026-12-20 23:59 UTC": true,
+  "Spot:CKBUSDT:6h:2026-12-21 05:59 UTC": true,
+  "Spot:LISTAUSDT:5m:2026-12-21 08:44 UTC": true
 }
