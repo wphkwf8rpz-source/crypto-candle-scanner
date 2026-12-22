@@ -415,5 +415,6 @@
   "Spot:DODOUSDT:3m:2026-12-21 18:14 UTC": true,
   "Spot:USDCUSDT:4h:2026-12-21 23:59 UTC": true,
   "Spot:EDENUSDT:3m:2026-12-22 00:50 UTC": true,
-  "Spot:CFGUSDT:4h:2026-12-21 23:59 UTC": true
+  "Spot:CFGUSDT:4h:2026-12-21 23:59 UTC": true,
+  "Spot:COINBUSDT:1d:2026-12-21 23:59 UTC": true
 }
