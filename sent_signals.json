@@ -426,5 +426,6 @@
   "Spot:ENSOUSDT:8h:2026-12-22 23:59 UTC": true,
   "Spot:TOWNSUSDT:1h:2026-12-23 06:59 UTC": true,
   "Spot:SPCXBUSDT:3m:2026-12-23 07:14 UTC": true,
-  "Spot:TSLABUSDT:3m:2026-12-23 07:14 UTC": true
+  "Spot:TSLABUSDT:3m:2026-12-23 07:14 UTC": true,
+  "Spot:INITUSDT:1m:2026-12-23 14:58 UTC": true
 }
