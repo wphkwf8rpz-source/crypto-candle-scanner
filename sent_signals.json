@@ -417,5 +417,11 @@
   "Spot:EDENUSDT:3m:2026-12-22 00:50 UTC": true,
   "Spot:CFGUSDT:4h:2026-12-21 23:59 UTC": true,
   "Spot:COINBUSDT:1d:2026-12-21 23:59 UTC": true,
-  "Spot:TSLABUSDT:2h:2026-12-22 19:59 UTC": true
+  "Spot:TSLABUSDT:2h:2026-12-22 19:59 UTC": true,
+  "Spot:TRXUSDT:4h:2026-12-22 23:59 UTC": true,
+  "Spot:PAXGUSDT:5m:2026-12-23 01:04 UTC": true,
+  "Spot:MMTUSDT:1h:2026-12-23 00:59 UTC": true,
+  "Spot:GTCUSDT:8h:2026-12-22 23:59 UTC": true,
+  "Spot:牛来USDT:1d:2026-12-22 23:59 UTC": true,
+  "Spot:ENSOUSDT:8h:2026-12-22 23:59 UTC": true
 }
