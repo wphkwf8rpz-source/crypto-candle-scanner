@@ -444,5 +444,9 @@
   "Spot:ALLOUSDT:6h:2026-12-23 23:59 UTC": true,
   "Spot:BCHUSDT:12h:2026-12-23 23:59 UTC": true,
   "Spot:ARKUSDT:2h:2026-12-23 23:59 UTC": true,
-  "Spot:KAITOUSDT:8h:2026-12-23 23:59 UTC": true
+  "Spot:KAITOUSDT:8h:2026-12-23 23:59 UTC": true,
+  "Spot:HYPEUSDT:30m:2026-12-24 06:59 UTC": true,
+  "Spot:MMTUSDT:2h:2026-12-24 05:59 UTC": true,
+  "Spot:INITUSDT:1h:2026-12-24 06:59 UTC": true,
+  "Spot:ZILUSDT:1m:2026-12-24 07:02 UTC": true
 }
