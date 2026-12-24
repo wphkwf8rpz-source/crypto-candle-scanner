@@ -435,5 +435,14 @@
   "Spot:RVNUSDT:30m:2026-12-23 20:29 UTC": true,
   "Spot:MEMEUSDT:8h:2026-12-23 15:59 UTC": true,
   "Spot:WBTCUSDT:1h:2026-12-23 19:59 UTC": true,
-  "Spot:币安人生USDT:2h:2026-12-23 19:59 UTC": true
+  "Spot:币安人生USDT:2h:2026-12-23 19:59 UTC": true,
+  "Spot:USD1USDT:12h:2026-12-23 23:59 UTC": true,
+  "Spot:DIAUSDT:8h:2026-12-23 23:59 UTC": true,
+  "Spot:SOXSBUSDT:15m:2026-12-24 00:44 UTC": true,
+  "Spot:FETUSDT:12h:2026-12-23 23:59 UTC": true,
+  "Spot:MIRAUSDT:2h:2026-12-23 23:59 UTC": true,
+  "Spot:ALLOUSDT:6h:2026-12-23 23:59 UTC": true,
+  "Spot:BCHUSDT:12h:2026-12-23 23:59 UTC": true,
+  "Spot:ARKUSDT:2h:2026-12-23 23:59 UTC": true,
+  "Spot:KAITOUSDT:8h:2026-12-23 23:59 UTC": true
 }
