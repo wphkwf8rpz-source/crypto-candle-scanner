@@ -475,5 +475,10 @@
   "Spot:MMTUSDT:8h:2026-12-24 23:59 UTC": true,
   "Spot:VIRTUALUSDT:4h:2026-12-24 23:59 UTC": true,
   "Spot:ORDIUSDT:4h:2026-12-24 23:59 UTC": true,
-  "Spot:WLFIUSDT:4h:2026-12-24 23:59 UTC": true
+  "Spot:WLFIUSDT:4h:2026-12-24 23:59 UTC": true,
+  "Spot:BTCUSDT:6h:2026-12-25 05:59 UTC": true,
+  "Spot:XRPUSDT:6h:2026-12-25 05:59 UTC": true,
+  "Spot:MSTRBUSDT:6h:2026-12-25 05:59 UTC": true,
+  "Spot:EURUSDT:6h:2026-12-25 05:59 UTC": true,
+  "Spot:WBTCUSDT:6h:2026-12-25 05:59 UTC": true
 }
