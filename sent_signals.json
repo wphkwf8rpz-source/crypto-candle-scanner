@@ -480,5 +480,15 @@
   "Spot:XRPUSDT:6h:2026-12-25 05:59 UTC": true,
   "Spot:MSTRBUSDT:6h:2026-12-25 05:59 UTC": true,
   "Spot:EURUSDT:6h:2026-12-25 05:59 UTC": true,
-  "Spot:WBTCUSDT:6h:2026-12-25 05:59 UTC": true
+  "Spot:WBTCUSDT:6h:2026-12-25 05:59 UTC": true,
+  "Spot:XRPUSDT:8h:2026-12-25 07:59 UTC": true,
+  "Spot:XLMUSDT:8h:2026-12-25 07:59 UTC": true,
+  "Spot:HBARUSDT:8h:2026-12-25 07:59 UTC": true,
+  "Spot:GRAMUSDT:6h:2026-12-25 11:59 UTC": true,
+  "Spot:MONUSDT:6h:2026-12-25 11:59 UTC": true,
+  "Spot:SOXSBUSDT:30m:2026-12-25 14:29 UTC": true,
+  "Spot:SNXXBUSDT:6h:2026-12-25 11:59 UTC": true,
+  "Spot:EURUSDT:8h:2026-12-25 07:59 UTC": true,
+  "Spot:POWRUSDT:4h:2026-12-25 11:59 UTC": true,
+  "Spot:VIRTUALUSDT:8h:2026-12-25 07:59 UTC": true
 }
