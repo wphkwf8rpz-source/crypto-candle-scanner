@@ -499,5 +499,8 @@
   "Spot:BARDUSDT:4h:2026-12-25 23:59 UTC": true,
   "Spot:INITUSDT:1h:2026-12-25 23:59 UTC": true,
   "Spot:XAUTUSDT:4h:2026-12-26 03:59 UTC": true,
-  "Spot:FOGOUSDT:12h:2026-12-25 23:59 UTC": true
+  "Spot:FOGOUSDT:12h:2026-12-25 23:59 UTC": true,
+  "Spot:MEUSDT:12h:2026-12-26 11:59 UTC": true,
+  "Spot:SAHARAUSDT:1h:2026-12-26 12:59 UTC": true,
+  "Spot:MAGICUSDT:6h:2026-12-26 11:59 UTC": true
 }
