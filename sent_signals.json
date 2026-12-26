@@ -502,5 +502,16 @@
   "Spot:FOGOUSDT:12h:2026-12-25 23:59 UTC": true,
   "Spot:MEUSDT:12h:2026-12-26 11:59 UTC": true,
   "Spot:SAHARAUSDT:1h:2026-12-26 12:59 UTC": true,
-  "Spot:MAGICUSDT:6h:2026-12-26 11:59 UTC": true
+  "Spot:MAGICUSDT:6h:2026-12-26 11:59 UTC": true,
+  "Spot:BTCUSDT:5m:2026-12-26 18:19 UTC": true,
+  "Spot:ETHUSDT:5m:2026-12-26 18:19 UTC": true,
+  "Spot:SOLUSDT:5m:2026-12-26 18:19 UTC": true,
+  "Spot:ZECUSDT:5m:2026-12-26 18:19 UTC": true,
+  "Spot:XRPUSDT:5m:2026-12-26 18:19 UTC": true,
+  "Spot:DOGEUSDT:5m:2026-12-26 18:19 UTC": true,
+  "Spot:SUIUSDT:5m:2026-12-26 18:19 UTC": true,
+  "Spot:ORCAUSDT:4h:2026-12-26 15:59 UTC": true,
+  "Spot:LINKUSDT:5m:2026-12-26 18:19 UTC": true,
+  "Spot:AVAXUSDT:5m:2026-12-26 18:19 UTC": true,
+  "Spot:MSTRBUSDT:5m:2026-12-26 18:19 UTC": true
 }
