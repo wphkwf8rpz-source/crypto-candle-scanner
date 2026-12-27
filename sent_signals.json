@@ -526,5 +526,10 @@
   "Spot:CATIUSDT:3m:2026-12-27 07:47 UTC": true,
   "Spot:XLMUSDT:15m:2026-12-27 07:44 UTC": true,
   "Spot:SYNUSDT:15m:2026-12-27 07:44 UTC": true,
-  "Spot:APTUSDT:15m:2026-12-27 07:44 UTC": true
+  "Spot:APTUSDT:15m:2026-12-27 07:44 UTC": true,
+  "Spot:DYMUSDT:8h:2026-12-27 15:59 UTC": true,
+  "Spot:EULUSDT:4h:2026-12-27 15:59 UTC": true,
+  "Spot:AVAXUSDT:30m:2026-12-27 19:29 UTC": true,
+  "Spot:BIOUSDT:4h:2026-12-27 15:59 UTC": true,
+  "Spot:NIGHTUSDT:6h:2026-12-27 17:59 UTC": true
 }
