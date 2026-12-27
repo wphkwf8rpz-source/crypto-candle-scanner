@@ -531,5 +531,6 @@
   "Spot:EULUSDT:4h:2026-12-27 15:59 UTC": true,
   "Spot:AVAXUSDT:30m:2026-12-27 19:29 UTC": true,
   "Spot:BIOUSDT:4h:2026-12-27 15:59 UTC": true,
-  "Spot:NIGHTUSDT:6h:2026-12-27 17:59 UTC": true
+  "Spot:NIGHTUSDT:6h:2026-12-27 17:59 UTC": true,
+  "Spot:PROMUSDT:4h:2026-12-27 19:59 UTC": true
 }
