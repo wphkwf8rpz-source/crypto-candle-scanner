@@ -514,5 +514,12 @@
   "Spot:LINKUSDT:5m:2026-12-26 18:19 UTC": true,
   "Spot:AVAXUSDT:5m:2026-12-26 18:19 UTC": true,
   "Spot:MSTRBUSDT:5m:2026-12-26 18:19 UTC": true,
-  "Spot:USDCUSDT:4h:2026-12-26 19:59 UTC": true
+  "Spot:USDCUSDT:4h:2026-12-26 19:59 UTC": true,
+  "Spot:UUSDT:2h:2026-12-26 23:59 UTC": true,
+  "Spot:UNIUSDT:3d:2026-12-26 23:59 UTC": true,
+  "Spot:BCHUSDT:2d:2026-12-26 23:59 UTC": true,
+  "Spot:VANAUSDT:1d:2026-12-26 23:59 UTC": true,
+  "Spot:CFGUSDT:30m:2026-12-27 01:29 UTC": true,
+  "Spot:NVDABUSDT:1h:2026-12-27 00:59 UTC": true,
+  "Spot:PIXELUSDT:12h:2026-12-26 23:59 UTC": true
 }
