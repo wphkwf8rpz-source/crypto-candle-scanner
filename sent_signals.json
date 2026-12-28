@@ -534,5 +534,9 @@
   "Spot:NIGHTUSDT:6h:2026-12-27 17:59 UTC": true,
   "Spot:PROMUSDT:4h:2026-12-27 19:59 UTC": true,
   "Spot:HOMEUSDT:2h:2026-12-28 01:59 UTC": true,
-  "Spot:ZILUSDT:1d:2026-12-27 23:59 UTC": true
+  "Spot:ZILUSDT:1d:2026-12-27 23:59 UTC": true,
+  "Spot:ETHUSDT:30m:2026-12-28 21:29 UTC": true,
+  "Spot:ENAUSDT:5m:2026-12-28 21:34 UTC": true,
+  "Spot:MONUSDT:30m:2026-12-28 21:29 UTC": true,
+  "Spot:ASTERUSDT:1h:2026-12-28 20:59 UTC": true
 }
