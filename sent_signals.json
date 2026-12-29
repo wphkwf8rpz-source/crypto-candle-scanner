@@ -538,5 +538,15 @@
   "Spot:ETHUSDT:30m:2026-12-28 21:29 UTC": true,
   "Spot:ENAUSDT:5m:2026-12-28 21:34 UTC": true,
   "Spot:MONUSDT:30m:2026-12-28 21:29 UTC": true,
-  "Spot:ASTERUSDT:1h:2026-12-28 20:59 UTC": true
+  "Spot:ASTERUSDT:1h:2026-12-28 20:59 UTC": true,
+  "Spot:BTCUSDT:5m:2026-12-29 03:54 UTC": true,
+  "Spot:ETHUSDT:5m:2026-12-29 03:54 UTC": true,
+  "Spot:UNIUSDT:5m:2026-12-29 03:54 UTC": true,
+  "Spot:BANKUSDT:3d:2026-12-28 23:59 UTC": true,
+  "Spot:FRAXUSDT:3d:2026-12-28 23:59 UTC": true,
+  "Spot:AVAXUSDT:2h:2026-12-29 03:59 UTC": true,
+  "Spot:MEMEUSDT:3d:2026-12-28 23:59 UTC": true,
+  "Spot:XLMUSDT:2h:2026-12-29 03:59 UTC": true,
+  "Spot:MUBUSDT:1h:2026-12-29 03:59 UTC": true,
+  "Spot:BANANAUSDT:2d:2026-12-28 23:59 UTC": true
 }
