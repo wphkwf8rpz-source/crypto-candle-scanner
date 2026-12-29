@@ -549,5 +549,9 @@
   "Spot:XLMUSDT:2h:2026-12-29 03:59 UTC": true,
   "Spot:MUBUSDT:1h:2026-12-29 03:59 UTC": true,
   "Spot:BANANAUSDT:2d:2026-12-28 23:59 UTC": true,
-  "Spot:FFUSDT:5m:2026-12-29 12:19 UTC": true
+  "Spot:FFUSDT:5m:2026-12-29 12:19 UTC": true,
+  "Spot:HOMEUSDT:2h:2026-12-29 19:59 UTC": true,
+  "Spot:HOMEUSDT:8h:2026-12-29 15:59 UTC": true,
+  "Spot:NEARUSDT:6h:2026-12-29 17:59 UTC": true,
+  "Spot:ALGOUSDT:3m:2026-12-29 20:14 UTC": true
 }
