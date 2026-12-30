@@ -562,5 +562,12 @@
   "Spot:PAXGUSDT:3m:2026-12-30 01:23 UTC": true,
   "Spot:ZRXUSDT:8h:2026-12-29 23:59 UTC": true,
   "Spot:INJUSDT:1h:2026-12-30 00:59 UTC": true,
-  "Spot:XPLUSDT:8h:2026-12-29 23:59 UTC": true
+  "Spot:XPLUSDT:8h:2026-12-29 23:59 UTC": true,
+  "Spot:YBUSDT:30m:2026-12-30 07:59 UTC": true,
+  "Spot:ZAMAUSDT:30m:2026-12-30 07:59 UTC": true,
+  "Spot:币安人生USDT:6h:2026-12-30 05:59 UTC": true,
+  "Spot:METISUSDT:6h:2026-12-30 05:59 UTC": true,
+  "Spot:METISUSDT:8h:2026-12-30 07:59 UTC": true,
+  "Spot:ONDOUSDT:3m:2026-12-30 08:26 UTC": true,
+  "Spot:WIFUSDT:4h:2026-12-30 07:59 UTC": true
 }
