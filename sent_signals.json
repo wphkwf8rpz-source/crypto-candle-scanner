@@ -569,5 +569,9 @@
   "Spot:METISUSDT:6h:2026-12-30 05:59 UTC": true,
   "Spot:METISUSDT:8h:2026-12-30 07:59 UTC": true,
   "Spot:ONDOUSDT:3m:2026-12-30 08:26 UTC": true,
-  "Spot:WIFUSDT:4h:2026-12-30 07:59 UTC": true
+  "Spot:WIFUSDT:4h:2026-12-30 07:59 UTC": true,
+  "Spot:ALGOUSDT:30m:2026-12-30 15:59 UTC": true,
+  "Spot:MSTRBUSDT:30m:2026-12-30 15:59 UTC": true,
+  "Spot:SOXSBUSDT:15m:2026-12-30 16:14 UTC": true,
+  "Spot:ARKMUSDT:2h:2026-12-30 15:59 UTC": true
 }
