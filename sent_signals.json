@@ -553,5 +553,14 @@
   "Spot:HOMEUSDT:2h:2026-12-29 19:59 UTC": true,
   "Spot:HOMEUSDT:8h:2026-12-29 15:59 UTC": true,
   "Spot:NEARUSDT:6h:2026-12-29 17:59 UTC": true,
-  "Spot:ALGOUSDT:3m:2026-12-29 20:14 UTC": true
+  "Spot:ALGOUSDT:3m:2026-12-29 20:14 UTC": true,
+  "Spot:BTCUSDT:1h:2026-12-30 00:59 UTC": true,
+  "Spot:ZECUSDT:1h:2026-12-30 00:59 UTC": true,
+  "Spot:SOLUSDT:1h:2026-12-30 00:59 UTC": true,
+  "Spot:HOMEUSDT:12h:2026-12-29 23:59 UTC": true,
+  "Spot:DOGEUSDT:1h:2026-12-30 00:59 UTC": true,
+  "Spot:PAXGUSDT:3m:2026-12-30 01:23 UTC": true,
+  "Spot:ZRXUSDT:8h:2026-12-29 23:59 UTC": true,
+  "Spot:INJUSDT:1h:2026-12-30 00:59 UTC": true,
+  "Spot:XPLUSDT:8h:2026-12-29 23:59 UTC": true
 }
