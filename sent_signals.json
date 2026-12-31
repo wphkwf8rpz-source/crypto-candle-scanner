@@ -579,5 +579,13 @@
   "Spot:BANANAUSDT:6h:2026-12-30 17:59 UTC": true,
   "Spot:UNIUSDT:15m:2026-12-30 22:14 UTC": true,
   "Spot:ARKMUSDT:4h:2026-12-30 19:59 UTC": true,
-  "Spot:ROBOUSDT:6h:2026-12-30 17:59 UTC": true
+  "Spot:ROBOUSDT:6h:2026-12-30 17:59 UTC": true,
+  "Spot:STRKUSDT:4h:2026-12-30 23:59 UTC": true,
+  "Spot:BANANAUSDT:3d:2026-12-30 23:59 UTC": true,
+  "Spot:UNIUSDT:4h:2026-12-30 23:59 UTC": true,
+  "Spot:DASHUSDT:4h:2026-12-30 23:59 UTC": true,
+  "Spot:HBARUSDT:30m:2026-12-31 02:29 UTC": true,
+  "Spot:INJUSDT:3d:2026-12-30 23:59 UTC": true,
+  "Spot:币安人生USDT:8h:2026-12-30 23:59 UTC": true,
+  "Spot:ROBOUSDT:4h:2026-12-30 23:59 UTC": true
 }
