@@ -592,5 +592,6 @@
   "Spot:XPLUSDT:8h:2026-12-31 07:59 UTC": true,
   "Spot:BIOUSDT:8h:2026-12-31 07:59 UTC": true,
   "Spot:SOMIUSDT:8h:2026-12-31 07:59 UTC": true,
-  "Spot:MAGICUSDT:6h:2026-12-31 05:59 UTC": true
+  "Spot:MAGICUSDT:6h:2026-12-31 05:59 UTC": true,
+  "Spot:HYPEUSDT:1m:2026-12-31 18:11 UTC": true
 }
