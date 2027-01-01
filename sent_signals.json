@@ -601,5 +601,14 @@
   "Spot:MSTRBUSDT:3d:2026-12-31 23:59 UTC": true,
   "Spot:SPCXBUSDT:30m:2027-01-01 03:59 UTC": true,
   "Spot:ZKPUSDT:6h:2026-12-31 23:59 UTC": true,
-  "Spot:WBTCUSDT:3d:2026-12-31 23:59 UTC": true
+  "Spot:WBTCUSDT:3d:2026-12-31 23:59 UTC": true,
+  "Spot:ZECUSDT:12h:2027-01-01 11:59 UTC": true,
+  "Spot:HYPEUSDT:8h:2027-01-01 07:59 UTC": true,
+  "Spot:STRKUSDT:12h:2027-01-01 11:59 UTC": true,
+  "Spot:SPCXBUSDT:4h:2027-01-01 11:59 UTC": true,
+  "Spot:ZAMAUSDT:12h:2027-01-01 11:59 UTC": true,
+  "Spot:INJUSDT:3m:2027-01-01 12:44 UTC": true,
+  "Spot:FFUSDT:2h:2027-01-01 11:59 UTC": true,
+  "Spot:TSLABUSDT:2h:2027-01-01 11:59 UTC": true,
+  "Spot:ZENUSDT:12h:2027-01-01 11:59 UTC": true
 }
