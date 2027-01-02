@@ -617,5 +617,8 @@
   "Spot:BICOUSDT:4h:2027-01-01 19:59 UTC": true,
   "Spot:LTCUSDT:1h:2027-01-01 19:59 UTC": true,
   "Spot:PAXGUSDT:8h:2027-01-01 15:59 UTC": true,
-  "Spot:COWUSDT:5m:2027-01-02 01:39 UTC": true
+  "Spot:COWUSDT:5m:2027-01-02 01:39 UTC": true,
+  "Spot:BICOUSDT:30m:2027-01-02 08:29 UTC": true,
+  "Spot:BICOUSDT:8h:2027-01-02 07:59 UTC": true,
+  "Spot:SOXSBUSDT:12h:2027-01-01 23:59 UTC": true
 }
