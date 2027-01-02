@@ -616,5 +616,6 @@
   "Spot:BANANAUSDT:6h:2027-01-01 17:59 UTC": true,
   "Spot:BICOUSDT:4h:2027-01-01 19:59 UTC": true,
   "Spot:LTCUSDT:1h:2027-01-01 19:59 UTC": true,
-  "Spot:PAXGUSDT:8h:2027-01-01 15:59 UTC": true
+  "Spot:PAXGUSDT:8h:2027-01-01 15:59 UTC": true,
+  "Spot:COWUSDT:5m:2027-01-02 01:39 UTC": true
 }
